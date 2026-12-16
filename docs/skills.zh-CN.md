@@ -28,6 +28,7 @@
 | [游戏操作反馈](../library/game-feel/SKILL.md) | game-feel | 为机制已正确的命中、落地、拾取等事件选择震屏、顿帧、缓动与音画反馈配方，按重要性分档并保持恢复；不替代控制器、镜头跟随或玩法规则设计。 | [原仓库](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) |
 | [游戏流程与资源图](../library/game-flow-diagrams/SKILL.md) | game-flow-diagrams | 当需要绘制或审查游戏流程图、玩法循环图或资源流转图时，沿真实构建标出玩家动作、状态转折与资源去向，核对反馈循环和移动端可读性。 | 工作区维护 |
 | [游戏美术与表现](../library/game-presentation/SKILL.md) | game-presentation | 按用途推进游戏美术、UI、动画和音效资源准备、真实引擎接入与可恢复验证；适用于表现升级，不用于纯玩法数值修改。 | 工作区维护 |
+| [游戏立项判断](../library/game-project-assessment/SKILL.md) | game-project-assessment | 判断游戏概念是否值得立项、继续投入或缩小范围，结合目标玩家、差异、制作产能、投入及验证证据形成建议；可独立调用或由脑暴流程按需调用，不接管已定规格的实现与普通创意发散。 | 工作区维护 |
 | [游戏运行时模式](../library/game-runtime-patterns/SKILL.md) | game-runtime-patterns | 当游戏资源或场景生命周期、时间输入、坐标碰撞、规则视图、联机会话或性能复用存在具体缺口，或浏览器游戏缺少可核验操作回放时，选择宿主适配配方并验证；不用于引擎选型、纯美术或无缺口全量架构重建。 | 工作区维护 |
 | [游戏界面与操作体验](../library/game-ui-ux/SKILL.md) | game-ui-ux | 实现或修复游戏 HUD 与菜单的布局缩放、安全区、键鼠或手柄焦点、返回路径和状态更新；按当前引擎与宿主结构采用，不用于普通网页视觉风格或纯玩法规则。 | [原仓库](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) |
 | [Godot 脚本开发模式](../library/godot-gdscript-patterns/SKILL.md) | godot-gdscript-patterns | 提供 Godot 4 的 GDScript 开发模式，涵盖信号、场景、状态机与性能优化。用于开发 Godot 游戏、实现游戏系统或学习脚本开发方法。 | [原仓库](https://github.com/wshobson/agents) |
@@ -35,6 +36,7 @@
 | [研究的人读表达](../library/human-research-expression/SKILL.md) | human-research-expression | 为已有研究案例或复杂报告判断哪些内容需要图解、动态或交互，并按理解任务组织人读表达；适用于规划、制作和审查报告表达，不替代原研究取证，也不用于仅修页面样式。 | 工作区维护 |
 | [中文自然表达](../library/humanizer-zh/SKILL.md) | humanizer-zh | 编辑中文文章、评论和文档中的空话、重复及模板化表达，让文字更自然，同时保留事实、确定程度和作者声音。适用于润色已有文本，不用于判断作者身份或保证通过 AI 检测器。 | [原仓库](https://github.com/op7418/Humanizer-zh) |
 | [交互设计](../library/interaction-design/SKILL.md) | interaction-design | 设计或修复网页、App 与游戏 UI 的控件选型、选择与输入、导航弹层、状态反馈、界面文案取舍、拖拽和交互动效；按需保持连续操作、取消恢复、输入替代与减少运动，不用于纯视觉风格、角色素材制作或玩法规则设计。 | 工作区维护 |
+| [关卡空间图](../library/level-spatial-diagrams/SKILL.md) | level-spatial-diagrams | 从关卡几何或作者白盒数据制作平面、轴测与多视点空间图，解释高低、遮挡、地标和配置运动；不代替流程图、场景美术或实际可达验证。 | 工作区维护 |
 | [经历与能力的机会探索](../library/opportunity-flow/SKILL.md) | opportunity-flow | 当用户希望从已有经历或能力系统探索副业、服务产品或职业转型机会，并形成优先级与行动计划，或要运行经历到机会的七步提示词时使用；普通简历润色、单项薪酬查询和仅研究提示词本身不自动启动本流程。 | 工作区维护 |
 | [像素素材制作](../library/pixel-asset-production/SKILL.md) | pixel-asset-production | 制作或扩展游戏像素角色、动作或物件时，按文字、参考图、分层素材或已有骨骼选路线并验证交付；不用于普通网页设计或单次图片缩放。 | 工作区维护 |
 | [中文通俗表达](../library/plain-language-zh/SKILL.md) | plain-language-zh | 将专业或抽象内容改写为目标读者能理解的日常表达。用于明确要求少术语、接地气，或非专业读者难以理解文案时；保留必要术语及准确含义，普通润色沿humanizer-zh。 | 工作区维护 |

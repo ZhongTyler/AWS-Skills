@@ -196,11 +196,11 @@
     "game-decision-support": {
       "destination": ".agents/skills/game-decision-support",
       "source": "library/game-decision-support",
-      "version": "2.2.1",
+      "version": "2.4.0",
       "files": {
         "README.zh-CN.md": "902228c946bfee0d14d0a879504892270d97e626bb23876337d55aad20f7f3e9",
         "references/design-hypotheses.md": "2e2c6df8dff9db7c38c68134bdceba7eaaf865d305427cb35834e45d7bcf9d60",
-        "SKILL.md": "ba06b02ed83bd4bcca39d30fdd1bcb6542904589aee4043b05d267cff1d53aa7"
+        "SKILL.md": "56f7de5c3497ca4a828219ad01664696de05e30dcd7c8fb78a8717ac3f4646b2"
       }
     },
     "game-evidence-collection": {
@@ -513,13 +513,13 @@
     "workflow-closure": {
       "destination": ".agents/skills/workflow-closure",
       "source": "library/workflow-closure",
-      "version": "2.2.1",
+      "version": "2.4.0",
       "files": {
         "README.zh-CN.md": "fc715dabdc46764b0a92fb1de41725673c28016e2c7b514915562c329f303fce",
         "references/khazix-LICENSE": "b7f53d07ea4ae2eef26a4f8b28cb7d4df95586e2aa713df408f1ffde9f5a0fea",
         "references/knowledge-consistency.md": "cf59c8a19474997ce9513177240c96fcae1a450c048eb99ac56d66abd95d3411",
         "references/reviewable-change.md": "76e04dd7ec1e83d06a76ff29c2230c048754408bf6d15dcf466c445aec95ffc4",
-        "SKILL.md": "c94d692bd410ea313a83b7968a7f3c85dbbe1c94742e73cdc31d177de0983697"
+        "SKILL.md": "166d25c0a3ea6d2802ca1bd6c941fc1da0cdaf7cec28a853e96fea22f1a5218d"
       }
     },
     "workflow-redesign": {
@@ -591,9 +591,27 @@
         "README.zh-CN.md": "9dff6d537a178073b2159cf66b3b94008153b55dec1600c817029d9ac82381ad",
         "SKILL.md": "19939669d4b17bd43f669d16161a97f01901868875911942aa7f0d9977f599f7"
       }
+    },
+    "game-project-assessment": {
+      "destination": ".agents/skills/game-project-assessment",
+      "source": "library/game-project-assessment",
+      "version": "2.4.0",
+      "files": {
+        "README.zh-CN.md": "27cf211fd8fe6fc397eb5db49bfde7e9ffcec3ba3598ac48de62dcd4cd55e220",
+        "SKILL.md": "71ecc79f28e7f0e69284f5d4f1c88105c3c1d6ae83218e84e596440f27d370fd"
+      }
+    },
+    "level-spatial-diagrams": {
+      "destination": ".agents/skills/level-spatial-diagrams",
+      "source": "library/level-spatial-diagrams",
+      "version": "2.4.0",
+      "files": {
+        "README.zh-CN.md": "544204da0ec5a0b11a2647a121ca475b582d4d1f99abe473ff26d6592389e61f",
+        "SKILL.md": "17552140ff642145fc63502aca9290d0ada5e1f0ac1f0e25d47a8b3e3ed6801e"
+      }
     }
   },
-  "previous_version": "2.3.0",
+  "previous_version": "2.3.1",
   "schema_version": 1,
-  "version": "2.3.1"
+  "version": "2.4.0"
 }

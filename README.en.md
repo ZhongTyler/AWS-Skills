@@ -1,8 +1,9 @@
 # Skills
 
-2.3.1 is a packaging and closure-message patch; all 45 method payloads are unchanged. See [upgrade and recovery](upgrades/2.3.1.md).
+[2.4.0 · Release and recovery](upgrades/2.4.0.md)
 
-The library contains 45 individually selectable methods.
+
+The library contains 47 individually selectable methods. Use game-project-assessment for investment decisions and level-spatial-diagrams for geometry and occlusion.
 
 2.3.0 adds document-organization, game-development-portfolio and game-flow-diagrams. Each works independently with user-provided documents or game evidence. Optional editing and diagram methods do not require a private workspace, Tools or online service. See the [review](docs/2.3.0-review.md).
 
@@ -54,7 +55,7 @@ Existing editing, interaction, evidence, research, runtime and workflow methods 
 
 ## 2.2.0 candidate changes
 
-Adds game-description-writing; updates UI feedback, production-state checks, layered artwork, optional explanatory media, candidate-service boundaries and standalone closure. 42 selectable skills; portfolio and flow-diagram drafts remain outside. See the [review](docs/2.2.0-review.md).
+2.2.0 added game-description-writing; updates UI feedback, production-state checks, layered artwork, optional explanatory media, candidate-service boundaries and standalone closure. 42 selectable skills; portfolio and flow-diagram drafts remain outside. See the [review](docs/2.2.0-review.md).
 
 ~~~mermaid
 flowchart LR

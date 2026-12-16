@@ -1,13 +1,14 @@
 # Skills
 
-2.3.1为包装与提交闭合补丁，45项方法不变；升级与恢复见[补丁说明](upgrades/2.3.1.md)。
+[2.4.0 · 游戏立项判断与关卡空间图](upgrades/2.4.0.md)
 
-当前方法库包含45项可独立选择的方法。
+
+当前方法库包含47项可独立选择的方法。判断下一笔投入用 [游戏立项判断](library/game-project-assessment/SKILL.md)，解释高差与遮挡用 [关卡空间图](library/level-spatial-diagrams/SKILL.md)。
 
 
 [English](README.en.md)
 
-本次新增持续文档组织、游戏开发作品介绍、游戏流程与资源图三项可独立选装的方法。先按任务选择入口；方法配合关系是文档路由，自动选择率与长期效果尚未实测。详见[2.3.0审阅](docs/2.3.0-review.md)。
+2.3.0 新增持续文档组织、游戏开发作品介绍、游戏流程与资源图三项可独立选装的方法。先按任务选择入口；方法配合关系是文档路由，自动选择率与长期效果尚未实测。详见[2.3.0审阅](docs/2.3.0-review.md)。
 
 ## 独立使用与相关模块
 
@@ -46,10 +47,10 @@ flowchart LR
     skills -.-> travel
 ```
 
-虚线表示可选协作，具体用途与接口见 module.json 和协作说明。
+虚线表示可选协作。具体用途与接口见 module.json 和协作说明。 / Dashed edges indicate optional cooperation. See module.json and the cooperation guide.
 <!-- module-panorama:end -->
 
-这是一份可选择安装的方法库。安装本包只把库放进 modules/skills，不会自动启用其中全部 Skill。包含开发方法、研究与决策、中文润色、工作流及游戏支持共 45 项；按实际任务选择，普通任务无需为了展示流程调用 Skill。
+这是一份可选择安装的方法库。安装本包只把库放进 modules/skills，不会自动启用其中全部 Skill。包含开发方法、研究与决策、中文润色、工作流及游戏支持共 47 项；按实际任务选择，普通任务无需为了展示流程调用 Skill。
 
 Python 3.10+，无第三方依赖。先列出目录，再选择安装到用户工作区（默认 Codex 的 .agents/skills）：
 
@@ -95,7 +96,7 @@ python scripts/skills.py rollback --target <workspace> --transaction <transactio
 
 `source-fidelity`可独立用于原材料转写或来源保真复核，保留原作者归属、数字条件、必要反例和案例链；它不证明外部事实真实，也不附带作者知识库的审核流水线。盲评新增按需重复与稳定性细则，工作流方法补齐跨入口覆盖、反例与剩余范围说明；不自动运行评测、调用模型或启动其他Agent。
 
-当前45项方法中包含`human-research-expression`与`anti-defensive-writing`。前者整理已有研究的人读表达，附完整渲染与核验脚本；HTML只用Python标准库，PDF按需配置ReportLab、Pillow与合法字体，不自动安装。推荐配合humanizer-zh、source-fidelity、evidence-audit；不可用时执行正文检查并如实注明。后者保留固定版本MIT原文、许可与宿主适配，普通润色无需额外调用。研究审查和Agent分工方法补齐查漏、返修复核与有界分工判据。所有方法可单独选择，安装不启动服务、模型或其他Agent。
+当前47项方法中包含`human-research-expression`与`anti-defensive-writing`。前者整理已有研究的人读表达，附完整渲染与核验脚本；HTML只用Python标准库，PDF按需配置ReportLab、Pillow与合法字体，不自动安装。推荐配合humanizer-zh、source-fidelity、evidence-audit；不可用时执行正文检查并如实注明。后者保留固定版本MIT原文、许可与宿主适配，普通润色无需额外调用。研究审查和Agent分工方法补齐查漏、返修复核与有界分工判据。所有方法可单独选择，安装不启动服务、模型或其他Agent。
 
 1.28.0补齐四项开发方法、已有评测分析与Finesse UI三专项入口，共39项。按问题选择，不强制串跑或自动派生Agent；Finesse只含已锁定的三专项，完整上游其他部分不算已安装。六项均无需其他业务包；原件、许可和来源随方法保留。
 
@@ -109,7 +110,7 @@ Existing editing, interaction, evidence, research, runtime and workflow methods 
 
 ## 2.2.0 候选更新
 
-新增game-description-writing；更新交互资源反馈、生产状态验证、原画分层、解释媒体可选路由、候选服务边界和独立收尾。共42项，作品集与流程图待后续审核。见[本版审阅](docs/2.2.0-review.md)。
+2.2.0 新增game-description-writing；更新交互资源反馈、生产状态验证、原画分层、解释媒体可选路由、候选服务边界和独立收尾。共42项，作品集与流程图待后续审核。见[本版审阅](docs/2.2.0-review.md)。
 
 ~~~mermaid
 flowchart LR
@@ -124,4 +125,4 @@ flowchart LR
 
 ## 中文名称、简介与来源
 
-42项方法的[中文目录](docs/skills.zh-CN.md)与各目录中的README.zh-CN.md来自同一份[中文映射](locales/zh-CN.json)。英文ID用于调用，外部方法附原仓库与来源记录。skills.json的人读字段由scripts/render_zh_catalog.py生成；上游正文、代码和既有许可保持原样。
+47项方法的[中文目录](docs/skills.zh-CN.md)与各目录中的README.zh-CN.md来自同一份[中文映射](locales/zh-CN.json)。英文ID用于调用，外部方法附原仓库与来源记录。skills.json的人读字段由scripts/render_zh_catalog.py生成；上游正文、代码和既有许可保持原样。

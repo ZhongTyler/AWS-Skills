@@ -1,5 +1,5 @@
 {
-  "previous_version": "2.3.0",
+  "previous_version": "2.3.1",
   "schema_version": 1,
   "skills": [
     {
@@ -229,6 +229,16 @@
       "origin_kind": "workspace_maintained_method"
     },
     {
+      "description": "判断游戏概念是否值得立项、继续投入或缩小范围，结合目标玩家、差异、制作产能、投入及验证证据形成建议；可独立调用或由脑暴流程按需调用，不接管已定规格的实现与普通创意发散。",
+      "id": "game-project-assessment",
+      "install_requires": [],
+      "optional_modules": [],
+      "display_name_zh": "游戏立项判断",
+      "description_original": "判断游戏概念是否值得立项、继续投入或缩小范围，结合目标玩家、差异、制作产能、投入及验证证据形成建议；可独立调用或由脑暴流程按需调用，不接管已定规格的实现与普通创意发散。",
+      "upstream_url": null,
+      "origin_kind": "workspace_maintained_method"
+    },
+    {
       "description": "当游戏资源或场景生命周期、时间输入、坐标碰撞、规则视图、联机会话或性能复用存在具体缺口，或浏览器游戏缺少可核验操作回放时，选择宿主适配配方并验证；不用于引擎选型、纯美术或无缺口全量架构重建。",
       "id": "game-runtime-patterns",
       "install_requires": [],
@@ -295,6 +305,16 @@
       "optional_modules": [],
       "display_name_zh": "交互设计",
       "description_original": "设计或修复网页、App与游戏UI的控件选型、选择与输入、导航弹层、状态反馈、界面文案取舍、拖拽和交互动效；按需保持连续操作、取消恢复、输入替代与减少运动，不用于纯视觉风格、角色素材制作或玩法规则设计。",
+      "upstream_url": null,
+      "origin_kind": "workspace_maintained_method"
+    },
+    {
+      "description": "从关卡几何或作者白盒数据制作平面、轴测与多视点空间图，解释高低、遮挡、地标和配置运动；不代替流程图、场景美术或实际可达验证。",
+      "id": "level-spatial-diagrams",
+      "install_requires": [],
+      "optional_modules": [],
+      "display_name_zh": "关卡空间图",
+      "description_original": "从关卡几何或作者白盒数据制作平面、轴测与多视点空间图，解释高低、遮挡、地标和配置运动；不代替流程图、场景美术或实际可达验证。",
       "upstream_url": null,
       "origin_kind": "workspace_maintained_method"
     },
@@ -459,6 +479,6 @@
       "origin_kind": "recorded_external_method"
     }
   ],
-  "version": "2.3.1",
+  "version": "2.4.0",
   "reader_locale": "locales/zh-CN.json"
 }
