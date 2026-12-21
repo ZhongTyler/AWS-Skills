@@ -5,9 +5,9 @@
     ".module/module_docs.py": "b0d9cf2aaba187d14be679de61f16c3dfc9c8346ff4739d176fa58983ab7ae65",
     ".module/module_manager.py": "faa9380a65ad962b51a22ba960b3f3a28a32c2afa2953498102aafb9aa6dda86",
     "AGENTS.md": "c4d351aac39a83e5b0595a1f51f2316b8a581ae6abb70ba7f875c6e7e32db1d1",
-    "LICENSE": "833d6fe27647cc75fef801dbe3a192ef4230447d878a69bfce70b80f7e9f518a",
-    "README.en.md": "e68e8808457a6de13522989ac475f7a1f18f5603c9f117c43754d8d1f5abfa33",
-    "README.md": "9b1700d4e656e961d79506cfeca2a5e06d5abc2c3fd9d942fd9a42ca745cefd6",
+    "LICENSE": "29c36e08f52518c71aaf7d258c7223e173f9d3de02eda79bf22b0c0b6678ae36",
+    "README.en.md": "a456f9a15aac7919b89595e50a5be33f3baee053223c7fa8d2a8265ffccd2a36",
+    "README.md": "94982cff7cfc23ea5c700362a35de2a48f591bd8513fd0545bb499cbd6e17530",
     "THIRD_PARTY_NOTICES.md": "c92a7cf3428afeb3db6d6bf3bc68f4a5bb7eedf03e974fff4bb956a09f047e09",
     "_release.json": "30837f8d60a7b628c9fd607ac1f4853c8e60ee088c21529c6f91b320d3b461a4",
     "catalog.json": "a43ce583b941d8aacc4d8667a171c184fb96ff954bf5c125b3518cc65619729b",
@@ -307,7 +307,7 @@
     "library/writing-for-agents/agents/openai.yaml": "eacb24b2a618cfb81dacb0416f4fdd75ddf3a8060f8ddb99aae1b1e301907e4b",
     "library/writing-for-agents/references/UPSTREAM.json": "81091222b403662e5f42ca74e2a19ce3f88069aa8ecc4e7ad7d8f3560a42049b",
     "locales/zh-CN.json": "85490da3edbb4277f516798657dbf0d2242181e8b70cb5ac038ae15482b380a3",
-    "module.json": "1a5fbf30d89be5faab285066555eafbec03974ad225af3957b09cf1cb43905e3",
+    "module.json": "4abc7db6e7edd68f9d01c2499da2645d7aeec8ffc6693ab3850cd821fbc33871",
     "scripts/_runtime.py": "227ee4d4b9a1f782acf5a6f184fa53516665b193036b90ee04db59376ce87098",
     "scripts/render_zh_catalog.py": "dc6ec2bc6870f2a9e843230e70738726dbc99a22730c413547eebedd3645cdd8",
     "scripts/skills.py": "6a5580c901a39762d2406ea8294c48f6b88e967ae89f4eba9671fb06853a42c9",
@@ -344,5 +344,5 @@
   },
   "id": "skills",
   "schema_version": 1,
-  "version": "2.4.0"
+  "version": "2.4.1"
 }
