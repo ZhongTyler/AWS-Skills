@@ -166,8 +166,21 @@
     {
       "id": "dual-layer-explainer",
       "display_name_zh": "直观与专业双层解释",
-      "description_zh": "当用户需要理解机制为何成立、如何运作及类比边界时，用直观模型对应准确术语；算法、协议、检索、推断或资源过程可按需做成可操作解释。普通定义、翻译、代码注释和明确实施不自动触发。",
-      "description_original": "当用户需要理解机制为何成立、如何运作及类比边界时，用直观模型对应准确术语；算法、协议、检索、推断或资源过程可按需做成可操作解释。普通定义、翻译、代码注释和明确实施不自动触发。",
+      "description_zh": "用直观模型讲清机制、术语与类比边界。也用于带我练、换题检验或选一件可能没想到的知识。普通定义、翻译、代码注释和明确实施不自动触发。",
+      "description_original": "用直观模型讲清机制、术语与类比边界。也用于带我练、换题检验或选一件可能没想到的知识。普通定义、翻译、代码注释和明确实施不自动触发。",
+      "upstream_url": null,
+      "upstream_detail_url": null,
+      "upstream_revision": null,
+      "license": null,
+      "origin_kind": "workspace_maintained_method",
+      "origin_label_zh": "工作区维护方法（此分类不作原创性认定）",
+      "provenance_evidence": []
+    },
+    {
+      "id": "dynamic-explainer",
+      "display_name_zh": "动态讲解",
+      "description_zh": "为科普、研究或游戏教学制作与返修过程图、参数图、双线对照、预测练习、互动章节或讲解短片。先用原文或静图试讲。普通问答、纯美术与一般界面小修不触发。",
+      "description_original": "为科普、研究或游戏教学制作与返修过程图、参数图、双线对照、预测练习、互动章节或讲解短片。先用原文或静图试讲。普通问答、纯美术与一般界面小修不触发。",
       "upstream_url": null,
       "upstream_detail_url": null,
       "upstream_revision": null,
@@ -304,6 +317,19 @@
       "provenance_evidence": []
     },
     {
+      "id": "game-experience-design",
+      "display_name_zh": "游戏体验设计",
+      "description_zh": "设计可玩的首局，或诊断玩法、探索、创造、扮演、合作、手感、难度与成长。针对玩家能做什么、为什么愿意继续及改后如何复验，选一个情境动手试。单纯修错、制作美术和立项评估可跳过。",
+      "description_original": "设计可玩的首局，或诊断玩法、探索、创造、扮演、合作、手感、难度与成长。针对玩家能做什么、为什么愿意继续及改后如何复验，选一个情境动手试。单纯修错、制作美术和立项评估可跳过。",
+      "upstream_url": null,
+      "upstream_detail_url": null,
+      "upstream_revision": null,
+      "license": null,
+      "origin_kind": "workspace_maintained_method",
+      "origin_label_zh": "工作区维护方法（此分类不作原创性认定）",
+      "provenance_evidence": []
+    },
+    {
       "id": "game-feel",
       "display_name_zh": "游戏操作反馈",
       "description_zh": "为机制已正确的命中、落地、拾取等事件选择震屏、顿帧、缓动与音画反馈配方，按重要性分档并保持恢复；不替代控制器、镜头跟随或玩法规则设计。",
@@ -368,8 +394,8 @@
     {
       "id": "game-runtime-patterns",
       "display_name_zh": "游戏运行时模式",
-      "description_zh": "当游戏资源或场景生命周期、时间输入、坐标碰撞、规则视图、联机会话或性能复用存在具体缺口，或浏览器游戏缺少可核验操作回放时，选择宿主适配配方并验证；不用于引擎选型、纯美术或无缺口全量架构重建。",
-      "description_original": "当游戏资源/场景生命周期、时间输入、坐标碰撞、规则视图、联机会话或性能复用存在具体缺口，或浏览器游戏缺少可核验操作回放时，选择宿主适配配方并验证；不用于引擎选型、纯美术或无缺口全量架构重建。",
+      "description_zh": "做可玩的游戏或原型时，按玩家动作定位场景加载、时间输入、碰撞、关卡可达与教学、角色知情、规则视图、联机、性能或浏览器回放。引擎选型、纯美术和已定位的小修跳过。",
+      "description_original": "做可玩的游戏或原型时，按玩家动作定位场景加载、时间输入、碰撞、关卡可达与教学、角色知情、规则视图、联机、性能或浏览器回放。引擎选型、纯美术和已定位的小修跳过。",
       "upstream_url": null,
       "upstream_detail_url": null,
       "upstream_revision": null,
@@ -575,8 +601,8 @@
     {
       "id": "reference-deconstruction",
       "display_name_zh": "范例反向拆解",
-      "description_zh": "当用户要从具体范例学会可迁移做法时，反向拆解成果、机制及适用条件；不用于单纯摘要、翻译、照图实施、事实验真或游戏体验问题诊断，材料是截图不构成触发理由。",
-      "description_original": "当用户要从具体范例学会可迁移做法时，反向拆解成果、机制及适用条件；不用于单纯摘要、翻译、照图实施、事实验真或游戏体验问题诊断，材料是截图不构成触发理由。",
+      "description_zh": "从具体范例、教材或项目经验中提炼下一次决策能用的方法，核适用条件和反例。不用于单纯摘要、翻译、照图实施、事实验真或游戏体验诊断。",
+      "description_original": "从具体范例、教材或项目经验中提炼下一次决策能用的方法，核适用条件和反例。不用于单纯摘要、翻译、照图实施、事实验真或游戏体验诊断。",
       "upstream_url": null,
       "upstream_detail_url": null,
       "upstream_revision": null,
@@ -588,8 +614,8 @@
     {
       "id": "research-collection",
       "display_name_zh": "研究材料搜集",
-      "description_zh": "为研究问题规划并执行多来源材料搜集，或围绕已有研究的关键缺口补证，控制重复、版本、读取范围和阶段投入；不用于普通单条事实查询、仅改写已给文本或自动订阅采集。",
-      "description_original": "为研究问题规划并执行多来源材料搜集，或围绕已有研究的关键缺口补证，控制重复、版本、读取范围和阶段投入；不用于普通单条事实查询、仅改写已给文本或自动订阅采集。",
+      "description_zh": "按研究缺口搜集与核对多来源材料，包括跨页表格、图轴、公式、视频过程与声音。区分版本、读取范围和未核项。普通单条事实查询、改写和自动订阅不触发。",
+      "description_original": "按研究缺口搜集与核对多来源材料，包括跨页表格、图轴、公式、视频过程与声音。区分版本、读取范围和未核项。普通单条事实查询、改写和自动订阅不触发。",
       "upstream_url": null,
       "upstream_detail_url": null,
       "upstream_revision": null,
@@ -663,8 +689,8 @@
     {
       "id": "task-tooling",
       "display_name_zh": "任务工具化",
-      "description_zh": "当任务因反复人工转译、批量校对、领域编辑或重复操作而低效，且缺少合适入口时，判断是否值得选用、适配或制作小工具；按需完成可供人和智能体使用的操作与实际使用验证。一次明确修改或现有命令已足够时直接完成。",
-      "description_original": "当任务因反复人工转译、批量校对、领域编辑或重复操作而低效，且缺少合适入口时，判断是否值得选用、适配或制作小工具；按需自主完成可供人和Agent使用的操作与真实消费验证。一次明确修改或现有命令已足够时直接完成。",
+      "description_zh": "按当前实例支持的动作选择工具。反复转译、批量校对、领域编辑或重复操作缺少合适入口时，按需适配或制作小工具，验证使用结果。一次明确修改或现有命令已够就直接完成。",
+      "description_original": "按当前实例支持的动作选择工具。反复转译、批量校对、领域编辑或重复操作缺少合适入口时，按需适配或制作小工具，验证使用结果。一次明确修改或现有命令已够就直接完成。",
       "upstream_url": null,
       "upstream_detail_url": null,
       "upstream_revision": null,
@@ -718,7 +744,7 @@
       ]
     }
   ],
-  "publication_version": "2.4.0",
+  "publication_version": "2.5.0",
   "review": {
     "input_snapshot_sha256": "f02d6481d8a3cd83818a5d7054a03c234d02564fa15ac0c596a6c20ad53b5175",
     "source_application_sha256": "0de2baf9664bf48d6a2bb25e24de605d2b5857c2ae01fb152e97e3e1e46ea960",
@@ -749,6 +775,21 @@
       "review": "Portable wording and optional dependencies reviewed. No external call or gameplay validation.",
       "prior_45_rows_unchanged": true,
       "version": "2.4.0"
+    },
+    {
+      "version": "2.5.0",
+      "method_ids": [
+        "dynamic-explainer",
+        "game-experience-design"
+      ],
+      "updated_descriptions": [
+        "dual-layer-explainer",
+        "game-runtime-patterns",
+        "reference-deconstruction",
+        "research-collection",
+        "task-tooling"
+      ],
+      "review": "Portable methods and original teaching examples. Maintainer wording review only. Existing upstream metadata, notices, historical snapshots and prior review records preserved. No new online calls."
     }
   ]
 }

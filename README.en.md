@@ -2,10 +2,13 @@
 
 Original work by ZhongTyler is licensed under [MIT + NO CLAUDE (MITNC-1.0)](LICENSE). Section 2 excludes Anthropic and other defined parties. Independent users may choose their tools for their own non-Anthropic purposes. Third-party material and earlier versions retain their respective terms.
 
-[2.4.0 · Release and recovery](upgrades/2.4.0.md)
+[2.5.0 · Select, upgrade and recover](upgrades/2.5.0.md) · [Changes and sources](docs/2.5.0-review.md)
 
+Choose from 49 independent methods. The method texts and worked examples are in Chinese.
 
-The library contains 47 individually selectable methods. Use game-project-assessment for investment decisions and level-spatial-diagrams for geometry and occlusion.
+- Use [dynamic-explainer](library/dynamic-explainer/SKILL.md) when changing a condition will help a reader see why the outcome changes. Try the [offline water tank](library/dynamic-explainer/assets/parameter-figure.html) without installing anything.
+- Use [game-experience-design](library/game-experience-design/SKILL.md) to prototype a first session, test a design choice or investigate player frustration. Pick one of 15 topics and try a playable slice.
+- Use [game-project-assessment](library/game-project-assessment/SKILL.md) for investment decisions and [level-spatial-diagrams](library/level-spatial-diagrams/SKILL.md) for geometry and occlusion.
 
 2.3.0 adds document-organization, game-development-portfolio and game-flow-diagrams. Each works independently with user-provided documents or game evidence. Optional editing and diagram methods do not require a private workspace, Tools or online service. See the [review](docs/2.3.0-review.md).
 
@@ -57,7 +60,7 @@ Existing editing, interaction, evidence, research, runtime and workflow methods 
 
 ## 2.2.0 candidate changes
 
-2.2.0 added game-description-writing; updates UI feedback, production-state checks, layered artwork, optional explanatory media, candidate-service boundaries and standalone closure. 42 selectable skills; portfolio and flow-diagram drafts remain outside. See the [review](docs/2.2.0-review.md).
+2.2.0 added game-description-writing; updates UI feedback, production-state checks, layered artwork, optional explanatory media, candidate-service boundaries and standalone closure. There were 42 methods at that release. Portfolio and flow diagrams joined in 2.3.0. See the [review](docs/2.2.0-review.md).
 
 ~~~mermaid
 flowchart LR
@@ -72,4 +75,4 @@ This is documented routing, not measured automatic selection. Tools remain optio
 
 ## Chinese reader catalog
 
-See the [Chinese catalog](docs/skills.zh-CN.md) and per-skill README.zh-CN.md entries, generated from [one locale source](locales/zh-CN.json). Invocation IDs and original methods remain unchanged. External origins follow preserved provenance records. Run python scripts/render_zh_catalog.py to check generated reader fields.
+See the [Chinese catalog](docs/skills.zh-CN.md) and per-skill README.zh-CN.md entries, generated from [one locale source](locales/zh-CN.json). Existing invocation IDs and upstream originals are preserved. External origins follow preserved provenance records. Run python scripts/render_zh_catalog.py to check generated reader fields.

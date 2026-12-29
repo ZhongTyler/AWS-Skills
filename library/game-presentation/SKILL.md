@@ -5,6 +5,8 @@ description: 按用途推进游戏美术、UI、动画和音效资源准备、�
 
 # 游戏表现
 
+GLB 等长却错拍、只想换一件物体的颜色，或怀疑别的部件也跟着变，先看[动作时间与材质](references/asset-handoff-patterns.md#glb动画与材料)。画面被挡、物件排序和局部返修看[同场景对照](references/asset-handoff-patterns.md#同场景对照)。制作过程讲解时，若已选装 `dynamic-explainer`，可取其中的代表镜头与成片复核。单张图能说清时直接交图。
+
 先读宿主的目标、资源规格与当前实际效果。若已安装 game-presentation 包，从其 README/workflow.md 加载本轮阶段；也可使用宿主已有等价流程，不假定固定目录或另一个包存在。
 
 用户选择本地生图时，按需读game-presentation包的local-image-workflow.md和Tools包的integrations/local-image/README.md。FLUX通用、Anima离线动漫、Z-Image中文概念一次选一条；通过Tools有限JSON入口生成或只加工已有PNG，按缺口调用抠图、明确遮罩合成或放大。先少量代表图，在真实尺寸和深浅底审查源图/加工版；adapter只生成未采用审图工作台，制作人确认后才走原交付。缺工具不隐式切云端。

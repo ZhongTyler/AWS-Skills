@@ -1,5 +1,5 @@
 {
-  "previous_version": "2.3.1",
+  "previous_version": "2.4.0",
   "schema_version": 1,
   "skills": [
     {
@@ -93,12 +93,22 @@
       "origin_kind": "recorded_external_method"
     },
     {
-      "description": "当用户需要理解机制为何成立、如何运作及类比边界时，用直观模型对应准确术语；算法、协议、检索、推断或资源过程可按需做成可操作解释。普通定义、翻译、代码注释和明确实施不自动触发。",
+      "description": "用直观模型讲清机制、术语与类比边界。也用于带我练、换题检验或选一件可能没想到的知识。普通定义、翻译、代码注释和明确实施不自动触发。",
       "id": "dual-layer-explainer",
       "install_requires": [],
       "optional_modules": [],
       "display_name_zh": "直观与专业双层解释",
-      "description_original": "当用户需要理解机制为何成立、如何运作及类比边界时，用直观模型对应准确术语；算法、协议、检索、推断或资源过程可按需做成可操作解释。普通定义、翻译、代码注释和明确实施不自动触发。",
+      "description_original": "用直观模型讲清机制、术语与类比边界。也用于带我练、换题检验或选一件可能没想到的知识。普通定义、翻译、代码注释和明确实施不自动触发。",
+      "upstream_url": null,
+      "origin_kind": "workspace_maintained_method"
+    },
+    {
+      "description": "为科普、研究或游戏教学制作与返修过程图、参数图、双线对照、预测练习、互动章节或讲解短片。先用原文或静图试讲。普通问答、纯美术与一般界面小修不触发。",
+      "id": "dynamic-explainer",
+      "install_requires": [],
+      "optional_modules": [],
+      "display_name_zh": "动态讲解",
+      "description_original": "为科普、研究或游戏教学制作与返修过程图、参数图、双线对照、预测练习、互动章节或讲解短片。先用原文或静图试讲。普通问答、纯美术与一般界面小修不触发。",
       "upstream_url": null,
       "origin_kind": "workspace_maintained_method"
     },
@@ -197,6 +207,16 @@
       "origin_kind": "workspace_maintained_method"
     },
     {
+      "description": "设计可玩的首局，或诊断玩法、探索、创造、扮演、合作、手感、难度与成长。针对玩家能做什么、为什么愿意继续及改后如何复验，选一个情境动手试。单纯修错、制作美术和立项评估可跳过。",
+      "id": "game-experience-design",
+      "install_requires": [],
+      "optional_modules": [],
+      "display_name_zh": "游戏体验设计",
+      "description_original": "设计可玩的首局，或诊断玩法、探索、创造、扮演、合作、手感、难度与成长。针对玩家能做什么、为什么愿意继续及改后如何复验，选一个情境动手试。单纯修错、制作美术和立项评估可跳过。",
+      "upstream_url": null,
+      "origin_kind": "workspace_maintained_method"
+    },
+    {
       "description": "为机制已正确的命中、落地、拾取等事件选择震屏、顿帧、缓动与音画反馈配方，按重要性分档并保持恢复；不替代控制器、镜头跟随或玩法规则设计。",
       "id": "game-feel",
       "install_requires": [],
@@ -239,12 +259,12 @@
       "origin_kind": "workspace_maintained_method"
     },
     {
-      "description": "当游戏资源或场景生命周期、时间输入、坐标碰撞、规则视图、联机会话或性能复用存在具体缺口，或浏览器游戏缺少可核验操作回放时，选择宿主适配配方并验证；不用于引擎选型、纯美术或无缺口全量架构重建。",
+      "description": "做可玩的游戏或原型时，按玩家动作定位场景加载、时间输入、碰撞、关卡可达与教学、角色知情、规则视图、联机、性能或浏览器回放。引擎选型、纯美术和已定位的小修跳过。",
       "id": "game-runtime-patterns",
       "install_requires": [],
       "optional_modules": [],
       "display_name_zh": "游戏运行时模式",
-      "description_original": "当游戏资源/场景生命周期、时间输入、坐标碰撞、规则视图、联机会话或性能复用存在具体缺口，或浏览器游戏缺少可核验操作回放时，选择宿主适配配方并验证；不用于引擎选型、纯美术或无缺口全量架构重建。",
+      "description_original": "做可玩的游戏或原型时，按玩家动作定位场景加载、时间输入、碰撞、关卡可达与教学、角色知情、规则视图、联机、性能或浏览器回放。引擎选型、纯美术和已定位的小修跳过。",
       "upstream_url": null,
       "origin_kind": "workspace_maintained_method"
     },
@@ -379,22 +399,22 @@
       "origin_kind": "recorded_external_method"
     },
     {
-      "description": "当用户要从具体范例学会可迁移做法时，反向拆解成果、机制及适用条件；不用于单纯摘要、翻译、照图实施、事实验真或游戏体验问题诊断，材料是截图不构成触发理由。",
+      "description": "从具体范例、教材或项目经验中提炼下一次决策能用的方法，核适用条件和反例。不用于单纯摘要、翻译、照图实施、事实验真或游戏体验诊断。",
       "id": "reference-deconstruction",
       "install_requires": [],
       "optional_modules": [],
       "display_name_zh": "范例反向拆解",
-      "description_original": "当用户要从具体范例学会可迁移做法时，反向拆解成果、机制及适用条件；不用于单纯摘要、翻译、照图实施、事实验真或游戏体验问题诊断，材料是截图不构成触发理由。",
+      "description_original": "从具体范例、教材或项目经验中提炼下一次决策能用的方法，核适用条件和反例。不用于单纯摘要、翻译、照图实施、事实验真或游戏体验诊断。",
       "upstream_url": null,
       "origin_kind": "workspace_maintained_method"
     },
     {
-      "description": "为研究问题规划并执行多来源材料搜集，或围绕已有研究的关键缺口补证，控制重复、版本、读取范围和阶段投入；不用于普通单条事实查询、仅改写已给文本或自动订阅采集。",
+      "description": "按研究缺口搜集与核对多来源材料，包括跨页表格、图轴、公式、视频过程与声音。区分版本、读取范围和未核项。普通单条事实查询、改写和自动订阅不触发。",
       "id": "research-collection",
       "install_requires": [],
       "optional_modules": [],
       "display_name_zh": "研究材料搜集",
-      "description_original": "为研究问题规划并执行多来源材料搜集，或围绕已有研究的关键缺口补证，控制重复、版本、读取范围和阶段投入；不用于普通单条事实查询、仅改写已给文本或自动订阅采集。",
+      "description_original": "按研究缺口搜集与核对多来源材料，包括跨页表格、图轴、公式、视频过程与声音。区分版本、读取范围和未核项。普通单条事实查询、改写和自动订阅不触发。",
       "upstream_url": null,
       "origin_kind": "workspace_maintained_method"
     },
@@ -439,12 +459,12 @@
       "origin_kind": "recorded_external_method"
     },
     {
-      "description": "当任务因反复人工转译、批量校对、领域编辑或重复操作而低效，且缺少合适入口时，判断是否值得选用、适配或制作小工具；按需完成可供人和智能体使用的操作与实际使用验证。一次明确修改或现有命令已足够时直接完成。",
+      "description": "按当前实例支持的动作选择工具。反复转译、批量校对、领域编辑或重复操作缺少合适入口时，按需适配或制作小工具，验证使用结果。一次明确修改或现有命令已够就直接完成。",
       "id": "task-tooling",
       "install_requires": [],
       "optional_modules": [],
       "display_name_zh": "任务工具化",
-      "description_original": "当任务因反复人工转译、批量校对、领域编辑或重复操作而低效，且缺少合适入口时，判断是否值得选用、适配或制作小工具；按需自主完成可供人和Agent使用的操作与真实消费验证。一次明确修改或现有命令已足够时直接完成。",
+      "description_original": "按当前实例支持的动作选择工具。反复转译、批量校对、领域编辑或重复操作缺少合适入口时，按需适配或制作小工具，验证使用结果。一次明确修改或现有命令已够就直接完成。",
       "upstream_url": null,
       "origin_kind": "workspace_maintained_method"
     },
@@ -479,6 +499,6 @@
       "origin_kind": "recorded_external_method"
     }
   ],
-  "version": "2.4.0",
+  "version": "2.5.0",
   "reader_locale": "locales/zh-CN.json"
 }

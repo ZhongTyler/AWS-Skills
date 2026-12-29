@@ -32,6 +32,8 @@
 
 直接回调与模拟时钟只证明局部状态转换；真实SDK测试、本机传输、多端网络、持久化恢复、生产鉴权、规模与真人体验分别保留证据。前一层成功不能晋升后一层。
 
+同一段操作只由一套权威规则推进，绘制时钟不反过来驱动规则。分开说明纯会话重放、真实双端请求、浏览器操作和公网服务各验证到哪里。没有现成网络环境也能先复验身份和状态迁移，别据此推断实际传输可靠。
+
 ## 原件与核验范围
 
 独立归纳自[rivet-dev/skills历史multiplayer-game](https://github.com/rivet-dev/skills/blob/ba5d3db3d7489cfc6190fd0de45b96e3787e1ea3/multiplayer-game/SKILL.md)及[当前十类游戏示例](https://github.com/rivet-dev/skills/tree/73df566973c7f6c6db728a40c9cd3a3fb435ec10/rivet-actors/examples/multiplayer-game-patterns)。当前例包声明MIT；历史独立Skill再分发许可未确认，本页不复制其正文或冒充原版安装。
